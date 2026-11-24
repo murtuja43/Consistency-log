@@ -156,6 +156,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Started working on 'worklet' project (also started working in Alpha Agent Lab again) </p>
 
+<p>🟢Prepared for tomorrow's lesson and fixed bugs of worklet project. </p>
+
 <hr/>
 
 
