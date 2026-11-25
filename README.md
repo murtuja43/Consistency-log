@@ -158,6 +158,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Prepared for tomorrow's lesson and fixed bugs of worklet project. </p>
 
+<p>🟢Prepared for professor Gaysin's lab assignments. </p>
+
 <hr/>
 
 
