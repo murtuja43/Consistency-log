@@ -160,6 +160,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Prepared for professor Gaysin's lab assignments. </p>
 
+<p>🟢Working in the hackathon project (kbtu hackathon)</p>
+
 <hr/>
 
 
