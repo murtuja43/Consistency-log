@@ -162,6 +162,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Working in the hackathon project (kbtu hackathon)</p>
 
+<p>🟢Prepared for professor Serovaisky's lesson and working on the kbtu project</p>
+
 <hr/>
 
 
