@@ -166,6 +166,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Started working on the worklet project again as I'm planning to launch it.</p>
 
+<p>🟢Working with deep learning and neural network models. (MLP & CNN)</p>
+
 <hr/>
 
 
