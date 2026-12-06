@@ -168,6 +168,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Working with deep learning and neural network models. (MLP & CNN)</p>
 
+<p>🟢Started learning computer vision basics from yt</p>
+
 <hr/>
 
 
