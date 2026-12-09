@@ -170,6 +170,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Started learning computer vision basics from yt</p>
 
+<p>🟢Worked with sympy library while creating algorithms</p>
+
 <hr/>
 
 
