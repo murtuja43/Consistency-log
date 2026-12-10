@@ -172,6 +172,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Worked with sympy library while creating algorithms</p>
 
+<p>🟢Revised the regressions</p>
+
 <hr/>
 
 
