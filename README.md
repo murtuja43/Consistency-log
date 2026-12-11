@@ -174,6 +174,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Revised the regressions</p>
 
+<p>🟢Learned the purpose of MAE, MSE, RMSE</p>
+
 <hr/>
 
 
