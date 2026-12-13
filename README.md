@@ -176,6 +176,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Learned the purpose of MAE, MSE, RMSE</p>
 
+<p>🟢Learned the difference and required parameters of gradient boosting, catboosting, xgboost</p>
+
 <hr/>
 
 
