@@ -178,6 +178,7 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Learned the difference and required parameters of gradient boosting, catboosting, xgboost</p>
 
+<p>🟢Learned to code and fin matrix sweep method, gauss seidel method also the explicit & implicit methods.</p>
 <hr/>
 
 
