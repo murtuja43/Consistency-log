@@ -182,6 +182,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Learned fractional step method and alternating direction method (PDE)</p>
 
+<p>🟢Learned Lagrange interpolating polynomials, Runge-Kutta, Gaussian method, Gauss-Jordan method, Euler and Modified Euler method and some more.</p>
+
 <hr/>
 
 
