@@ -184,6 +184,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Learned Lagrange interpolating polynomials, Runge-Kutta, Gaussian method, Gauss-Jordan method, Euler and Modified Euler method and some more.</p>
 
+<p>🟢Worked with some deformable media models.</p>
+
 <hr/>
 
 
