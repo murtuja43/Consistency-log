@@ -186,6 +186,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Worked with some deformable media models.</p>
 
+<p>🟢Learned about Nondimensionalization of mathematical models of deformable mediums.</p>
+
 <hr/>
 
 
