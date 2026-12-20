@@ -188,6 +188,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Learned about Nondimensionalization of mathematical models of deformable mediums.</p>
 
+<p>🟢Used XGBoost, CatBoost and saw the difference, XGBoost need encoding for categorical handling, while CatBoost has build in function to do it.</p>
+
 <hr/>
 
 
