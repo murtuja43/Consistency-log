@@ -190,6 +190,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Used XGBoost, CatBoost and saw the difference, XGBoost need encoding for categorical handling, while CatBoost has build in function to do it.</p>
 
+<p>🟢Learned fractional step method, mathematical modeling of atmospheric processes, mathematical modeling of ocean pollution, mathematical modeling of internal flows, mathematical modeling of convective heat and mass transfer, mathematical modeling of wind flow around man made obstacles.</p>
+
 <hr/>
 
 
