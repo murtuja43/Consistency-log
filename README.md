@@ -192,6 +192,8 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Learned fractional step method, mathematical modeling of atmospheric processes, mathematical modeling of ocean pollution, mathematical modeling of internal flows, mathematical modeling of convective heat and mass transfer, mathematical modeling of wind flow around man made obstacles.</p>
 
+<p>🟢Practiced the models and physical and geometrical interpretation of these models.</p>
+
 <hr/>
 
 
