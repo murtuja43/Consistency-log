@@ -196,6 +196,7 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Learned Lagrange problems, Bolza Problem, Brachistochrone problem, and some more.</p>
 
+<p>🟢Learned Lagrange problems different variants- family variant, high order variant, multidimensional variant.</p>
 <hr/>
 
 
