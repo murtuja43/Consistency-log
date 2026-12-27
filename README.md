@@ -199,6 +199,9 @@ so much about things and are happy. But sometimes people think about thinks like
 <p>🟢Learned Lagrange problems different variants- family variant, high order variant, multidimensional variant.</p>
 
 <p>🟢Went through the worklet app development.</p>
+
+<p>🟢Learned the difference between models of linear, nonlinear and when which one is used.</p>
+
 <hr/>
 
 
