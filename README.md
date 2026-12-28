@@ -202,6 +202,7 @@ so much about things and are happy. But sometimes people think about thinks like
 
 <p>🟢Learned the difference between models of linear, nonlinear and when which one is used.</p>
 
+<p>🟢Learned Hamilton's variational principle and applied with real example.</p>
 <hr/>
 
 
